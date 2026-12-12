@@ -82,6 +82,7 @@ feel free to use these emojis: https://gist.github.com/rxaviers/7360908 :relaxed
 - [atmvir](https://github.com/atmvir) better call atmvir
 - [Farham Pouryousefi](https://github.com/Farham-py) 😁🔥
 - [Mohammad Hassani RV](https://github.com/mohammadrv20)
+- [SAM842-ir](https://github.com/SAM842-ir)
 - [Amirhossein Movahedi](https://github.com/Amirhossein172)
 - [Pooyan Mohsenian](https://github.com/pooyancoder) 🚀
 - [Bahar Esfahani](https://github.com/Bahar-prog-max) :alien::star:
